@@ -97,6 +97,7 @@ const translations = {
       documentsTitle: "Documentos",
       documentsText: "Disponibilizo aqui o meu currículo, certificados e outros documentos relevantes.",
       cvPdf: "Currículo (PDF)",
+      cv2Pdf: "Resumo do Curriculo (PDF)",
       certPdf: "Certificados (.zip com PDFs)",
 
       footerText: "Feito com curiosidade e chá preto."
@@ -199,6 +200,7 @@ const translations = {
       documentsTitle: "Documents",
       documentsText: "Here you can find my CV, certificates and other relevant documents.",
       cvPdf: "CV (PDF)",
+      cv2Pdf: "Short version of CV (PDF)",
       certPdf: "Certificates (ZIP containing PDFs)",
 
       footerText: "Made with curiosity and black tea."
@@ -301,6 +303,7 @@ const translations = {
       documentsTitle: "Documentos",
       documentsText: "Aquí puedes encontrar mi currículum, certificados y otros documentos relevantes.",
       cvPdf: "Currículum (PDF)",
+      cv2Pdf: "Currículum encortado (PDF)",
       certPdf: "Certificados (ZIP con PDFs)",
 
       footerText: "Hecho con curiosidad y té negro."
